@@ -4,9 +4,9 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
 namespace Jobber.Infrastructure.Data.Configurations;
 
-public class ApplicationConfiguration : IEntityTypeConfiguration<Application>
+public class JobApplicationConfiguration : IEntityTypeConfiguration<JobApplication>
 {
-    public void Configure(EntityTypeBuilder<Application> builder)
+    public void Configure(EntityTypeBuilder<JobApplication> builder)
     {
         builder.HasKey(x => x.Id);
 

@@ -1,6 +1,6 @@
 namespace Jobber.Domain.Enums;
 
-public enum ApplicationStatus
+public enum JobApplicationStatus
 {
     Pending = 1,
     Reviewed = 2,

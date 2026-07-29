@@ -15,5 +15,5 @@ public class Vacancy : BaseEntity
     
     public Guid EmployerId { get; set; }
     public Employer Employer { get; set; }
-    public ICollection<Application> Applications { get; set; }
+    public ICollection<JobApplication> Applications { get; set; }
 }

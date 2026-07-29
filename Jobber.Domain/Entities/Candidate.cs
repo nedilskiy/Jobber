@@ -9,5 +9,5 @@ public class Candidate : BaseEntity
     public string Email { get; set; }
     
     public ExperienceLevel ExperienceLevel { get; set; }
-    public ICollection<Application> Applications { get; set; }
+    public ICollection<JobApplication> Applications { get; set; }
 }

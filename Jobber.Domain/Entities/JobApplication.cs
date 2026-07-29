@@ -2,10 +2,10 @@ using Jobber.Domain.Enums;
 
 namespace Jobber.Domain.Entities;
 
-public class Application : BaseEntity
+public class JobApplication : BaseEntity
 {
     public string CoverLetter { get; set; }
-    public ApplicationStatus ApplicationStatus { get; set; }
+    public JobApplicationStatus JobApplicationStatus { get; set; }
     
     public Guid CandidateId { get; set; }
     public Candidate Candidate { get; set; }
